@@ -15,8 +15,8 @@ If you discover a security vulnerability, please report it responsibly.
 **Option 1: GitHub Security Advisories**
 Use the [Security Advisories](https://github.com/lewiswigmore/virus.xcheck/security/advisories/new) tab on this repository to privately report the issue.
 
-**Option 2: Email**
-Contact the maintainer at [lewiswigmore on GitHub](https://github.com/lewiswigmore).
+**Option 2: GitHub profile**
+Contact the [maintainer on GitHub](https://github.com/lewiswigmore).
 
 Please include:
 - A description of the vulnerability
