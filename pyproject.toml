@@ -40,9 +40,9 @@ report = ["plotly>=5.18,<7.0", "pandas", "jinja2"]
 dev = ["pytest~=8.0"]
 
 [project.urls]
-Homepage = "https://github.com/lewiswigmore/virus.xcheck"
-Repository = "https://github.com/lewiswigmore/virus.xcheck"
-Issues = "https://github.com/lewiswigmore/virus.xcheck/issues"
+Homepage = "https://github.com/lew155s/virus.xcheck"
+Repository = "https://github.com/lew155s/virus.xcheck"
+Issues = "https://github.com/lew155s/virus.xcheck/issues"
 
 [project.scripts]
 virusxcheck = "virusxcheck:main"
