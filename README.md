@@ -7,10 +7,10 @@
   ╚═══╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═╝╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═╝╚══════╝ ╚═════╝╚═╝  ╚═╝
 ```
 <p align="left">
-      <a href="https://github.com/lewiswigmore/virus.xcheck/releases"><img src="https://img.shields.io/github/v/release/lewiswigmore/virus.xcheck" alt="Version"></a>
-      <a href="https://github.com/lewiswigmore/virus.xcheck"><img src="https://img.shields.io/badge/python-3.8%2B-blue" alt="Python 3.8+"></a>
-      <a href="https://github.com/lewiswigmore/virus.xcheck/blob/main/LICENSE"><img src="https://img.shields.io/github/license/lewiswigmore/virus.xcheck" alt="License"></a>
-      <a href="https://github.com/lewiswigmore/virus.xcheck"><img src="https://img.shields.io/badge/GitHub-Follow%20on%20GitHub-inactive.svg?logo=github"></a>
+      <a href="https://github.com/lew155s/virus.xcheck/releases"><img src="https://img.shields.io/github/v/release/lew155s/virus.xcheck" alt="Version"></a>
+      <a href="https://github.com/lew155s/virus.xcheck"><img src="https://img.shields.io/badge/python-3.8%2B-blue" alt="Python 3.8+"></a>
+      <a href="https://github.com/lew155s/virus.xcheck/blob/main/LICENSE"><img src="https://img.shields.io/github/license/lew155s/virus.xcheck" alt="License"></a>
+      <a href="https://github.com/lew155s/virus.xcheck"><img src="https://img.shields.io/badge/GitHub-Follow%20on%20GitHub-inactive.svg?logo=github"></a>
 </p>
 
 > **Service notice (October 2026):** Virus.Exchange (virus.exchange) has shut down: the domain now redirects to [vx-underground.org](https://vx-underground.org/) and its public sample bucket was removed. As of v0.2.3, virusxcheck runs in **VirusTotal-only mode**: VX lookups are disabled and a VirusTotal API key (VIRUSTOTAL_API_KEY) is required.
@@ -53,7 +53,7 @@ This installs additional dependencies (plotly, pandas, jinja2) needed for HTML r
 ### From Source
 
 ```bash
-git clone https://github.com/lewiswigmore/virus.xcheck.git
+git clone https://github.com/lew155s/virus.xcheck.git
 cd virus.xcheck
 pip install -r requirements.txt
 ```
