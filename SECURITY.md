@@ -13,10 +13,10 @@ Only the latest version on the `main` branch is supported with security updates.
 If you discover a security vulnerability, please report it responsibly.
 
 **Option 1: GitHub Security Advisories**
-Use the [Security Advisories](https://github.com/lewiswigmore/virus.xcheck/security/advisories/new) tab on this repository to privately report the issue.
+Use the [Security Advisories](https://github.com/lew155s/virus.xcheck/security/advisories/new) tab on this repository to privately report the issue.
 
 **Option 2: Email**
-Contact the maintainer at [lewiswigmore on GitHub](https://github.com/lewiswigmore).
+Contact the maintainer at [lew155s on GitHub](https://github.com/lew155s).
 
 Please include:
 - A description of the vulnerability
